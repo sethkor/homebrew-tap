@@ -6,6 +6,7 @@ class Lexbelt < Formula
   desc "Fast S3 Tools built in GoLang Using Multiparts and Concurrency"
   homepage ""
   version "0.0.9"
+  deprecate! date: "2026-12-14", because: :repo_archived
   bottle :unneeded
 
   on_macos do
