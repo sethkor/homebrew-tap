@@ -6,7 +6,6 @@ class S3kor < Formula
   desc "Fast S3 Tools built in GoLang Using Multiparts and Concurrency"
   homepage ""
   version "0.0.37"
-  bottle :unneeded
 
   on_macos do
     if Hardware::CPU.intel?
