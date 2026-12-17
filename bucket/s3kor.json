@@ -1,19 +1,19 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sethkor/s3kor/releases/download/v0.3.0/s3kor_0.3.0_Windows_amd64.zip",
+            "url": "https://github.com/sethkor/s3kor/releases/download/v0.3.1/s3kor_0.3.1_Windows_amd64.zip",
             "bin": [
                 "s3kor.exe"
             ],
-            "hash": "69c5dec0082b977d8b8655b54f1205195a2d3b5b0b0b2636e4189e711164672c"
+            "hash": "ad253e95e6df5e46842d309b6f5db6a72cddfd5aebf0f4a1aaa1890da59c36ff"
         },
         "arm64": {
-            "url": "https://github.com/sethkor/s3kor/releases/download/v0.3.0/s3kor_0.3.0_Windows_arm64.zip",
+            "url": "https://github.com/sethkor/s3kor/releases/download/v0.3.1/s3kor_0.3.1_Windows_arm64.zip",
             "bin": [
                 "s3kor.exe"
             ],
-            "hash": "f7d8891da55cdfc93c34bd1703446071520d927c985a65fa1ccd61f1de265f2a"
+            "hash": "47f467edbc1e7aed4c6d1f8b101e32e2e34be3668c280c415bc827c9cb57edef"
         }
     },
     "homepage": "https://github.com/sethkor/s3kor",
