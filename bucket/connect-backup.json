@@ -1,26 +1,26 @@
 {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/sethkor/connect-backup/releases/download/v0.9.0/connect-backup_0.9.0_Windows_386.zip",
+            "url": "https://github.com/sethkor/connect-backup/releases/download/v0.10.0/connect-backup_0.10.0_Windows_386.zip",
             "bin": [
                 "connect-backup.exe"
             ],
-            "hash": "47771c8661cdbd8c7213aae521261002f41fe460d3e063c7c0e6d836b1057bf5"
+            "hash": "a6ec883327cfbbdcadd230cbff6f4a530a5ec4db74ebe65b2f70a0403a857101"
         },
         "64bit": {
-            "url": "https://github.com/sethkor/connect-backup/releases/download/v0.9.0/connect-backup_0.9.0_Windows_amd64.zip",
+            "url": "https://github.com/sethkor/connect-backup/releases/download/v0.10.0/connect-backup_0.10.0_Windows_amd64.zip",
             "bin": [
                 "connect-backup.exe"
             ],
-            "hash": "919122b3d155f8835a991f2eb90a6d06a4e2243ccac3e3434e479ab880ccf691"
+            "hash": "30b1eed378de55b62430072726f5443c76a3e445edbd762cb4242649e85decd6"
         },
         "arm64": {
-            "url": "https://github.com/sethkor/connect-backup/releases/download/v0.9.0/connect-backup_0.9.0_Windows_arm64.zip",
+            "url": "https://github.com/sethkor/connect-backup/releases/download/v0.10.0/connect-backup_0.10.0_Windows_arm64.zip",
             "bin": [
                 "connect-backup.exe"
             ],
-            "hash": "66521b6014af190f260ff56e08a3ed92b2250951d666147bb9d8c95c3080c2c4"
+            "hash": "bf5e0cb990b77b8dbe6cb50452c8e9b865f7647ba6f9e561439daa923e7afcf0"
         }
     },
     "homepage": "https://github.com/sethkor/connect-backup",
